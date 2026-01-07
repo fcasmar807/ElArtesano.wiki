@@ -1,1 +1,6 @@
-Welcome to the ElArtesano wiki!
+Planificación a 20 semanas 
+
+1º Semana: 
+
+2º Semana: 
+
