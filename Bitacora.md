@@ -1,0 +1,1 @@
+1º semana: Hice el esquema entidad-relacion y parte de figma 
